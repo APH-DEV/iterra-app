@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iterra — przewodnik podróżniczy offline</title>
+<meta name="description" content="Iterra to kuratorowany przewodnik podróżniczy, który działa bez zasięgu. Zaczynamy od Krety.">
+<style>
+  :root{
+    --sea:#1b4965; --sea-deep:#0f2e47; --sand:#f6f1e7; --card:#fffdf8;
+    --terracotta:#c1644a; --ink:#1c2630; --ink-soft:#4a5663; --line:#e6ded0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--sand);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:0 24px}
+  header{background:linear-gradient(160deg,#f3d9b0,#cf8f5f 30%,#3a5570 70%,var(--sea-deep));
+    color:#fff;text-align:center;padding:72px 24px 64px}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-size:52px;letter-spacing:1px;font-weight:400}
+  .tag{font-family:Georgia,serif;font-style:italic;opacity:.92;margin-top:8px;font-size:18px}
+  .badges{margin-top:22px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:13px;opacity:.9}
+  .badges span{display:inline-flex;align-items:center;gap:5px}
+  section{padding:44px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:Georgia,serif;font-size:26px;font-weight:400;margin-bottom:14px;color:var(--sea)}
+  p{color:var(--ink-soft);margin-bottom:12px}
+  .lead{font-size:18px;color:var(--ink)}
+  ul{margin:8px 0 8px 20px;color:var(--ink-soft)}
+  li{margin-bottom:6px}
+  a{color:var(--terracotta);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:8px}
+  .mail{font-size:20px;font-weight:600;color:var(--sea)}
+  .btn{display:inline-block;margin-top:8px;background:var(--sea);color:#fff;padding:11px 20px;border-radius:12px;font-weight:600}
+  .btn:hover{text-decoration:none;background:var(--sea-deep)}
+  footer{text-align:center;padding:32px 24px;color:var(--ink-soft);font-size:13px}
+  .lang{font-size:12px;color:var(--ink-soft);text-align:center;padding-top:8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Iterra</div>
+  <div class="tag">Twoje drogi przez Morze Śródziemne</div>
+  <div class="badges"><span>✓ Bez reklam</span><span>✓ Bez konta</span><span>✓ Offline</span></div>
+</header>
+
+<div class="wrap">
+  <section>
+    <p class="lead">Iterra to elegancki, kuratorowany przewodnik podróżniczy zaprojektowany tak, by działał wtedy, gdy najbardziej go potrzebujesz — bez zasięgu. Zaczynamy od Krety, z czasem dojdą kolejne wyspy Morza Śródziemnego.</p>
+    <ul>
+      <li>Mapy, opisy miejsc, godziny otwarcia, bilety, autobusy KTEL i promy — wszystko offline</li>
+      <li>Planer wycieczek, pogoda, rozmówki, przelicznik walut (kursy EBC)</li>
+      <li>Aplikacja na Apple Watch, widget, skróty Siri</li>
+      <li>Prywatność: bez reklam, bez konta, bez śledzenia</li>
+    </ul>
+  </section>
+
+  <section id="support">
+    <h2>Pomoc &amp; kontakt</h2>
+    <p>Masz pytanie, sugestię albo znalazłeś błąd? Napisz — odpowiadamy osobiście.</p>
+    <div class="card">
+      <div class="mail">aphbook.pl@gmail.com</div>
+      <a class="btn" href="mailto:aphbook.pl@gmail.com?subject=Iterra">Napisz do nas</a>
+    </div>
+  </section>
+
+  <section id="privacy-link">
+    <h2>Prywatność</h2>
+    <p>Iterra nie zbiera, nie przechowuje ani nie udostępnia żadnych danych osobowych. Wszystko zostaje na Twoim urządzeniu.</p>
+    <p><a href="privacy.html">→ Pełna polityka prywatności (PL / EN / DE)</a></p>
+  </section>
+</div>
+
+<footer>
+  © 2026 APHBOOK · Iterra<br>
+  <span class="lang">Made for travelers who want to be present, not online.</span>
+</footer>
+</body>
+</html>
